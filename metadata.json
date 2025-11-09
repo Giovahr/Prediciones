@@ -1,0 +1,5 @@
+{
+  "name": "Sales Prediction & Scenario Simulator",
+  "description": "Upload sales data from CSV or Excel files, train a multiple linear regression model, and simulate different scenarios to predict outcomes. The app visualizes model performance and scenario predictions with interactive charts for insightful analysis.",
+  "requestFramePermissions": []
+}
